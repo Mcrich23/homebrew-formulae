@@ -2,8 +2,8 @@ class ContainerCompose < Formula
   desc "Manage Apple Container with Docker Compose files"
   homepage "https://github.com/mcrich23/container-compose"
 
-  url "https://github.com/Mcrich23/container-compose/releases/download/1.3.0/container-compose"
-  sha256 "9c0ad99e713ddb96a41252c0a6bbf2c37aa1ef7ecee30a5d48299fdaa49a37e0"
+  url "https://github.com/Mcrich23/container-compose/releases/download/1.3.1/container-compose"
+  sha256 "c8d8d25dd2f8ebae4984c5688bdea5e5b1f160d884e374cd504c6c5759e5d4c3"
 
   # License is MIT
   license "MIT"
